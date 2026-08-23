@@ -25,7 +25,7 @@
 1. 全局安装 Skill：
 
 ```bash
-npx skills add oil-oil/codex-deepseek-subagent -g -y
+npx skills add Fr4nkMut5um1/codex-deepseek-subagent -g -y
 ```
 
 2. 重启桌面应用并新建任务，让 Skill 生效。
